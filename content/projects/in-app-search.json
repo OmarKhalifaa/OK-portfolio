@@ -26,7 +26,7 @@
     {
       "type": "rich_text",
       "sectionId": "brief",
-      "navLabel": "The challenge",
+      "navLabel": "The problem",
       "showInNav": true,
       "heading": "Making room for the shop.",
       "contentWidth": "wide",

@@ -35,7 +35,7 @@
     {
       "type": "feature_grid",
       "sectionId": "design-problems",
-      "navLabel": "The problems",
+      "navLabel": "What needed work",
       "showInNav": true,
       "eyebrow": "What needed work",
       "heading": "Three things to make clearer.",

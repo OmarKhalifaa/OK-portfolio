@@ -55,7 +55,7 @@
     {
       "type": "widget_showcase",
       "sectionId": "explore-widget",
-      "navLabel": "Explore the widget",
+      "navLabel": "Try the widget",
       "showInNav": true,
       "eyebrow": "Try it yourself",
       "heading": "Explore the widget.",
@@ -143,7 +143,7 @@
     {
       "type": "two_column_text",
       "sectionId": "outcome",
-      "navLabel": "Built to evolve",
+      "navLabel": "Why we built it",
       "showInNav": true,
       "eyebrow": "Why we built it",
       "heading": "Built in-house to grow with our needs.",

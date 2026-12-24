@@ -5,21 +5,21 @@
     {
       "type": "two_column_text",
       "sectionId": "overview",
-      "navLabel": "The trigger",
+      "navLabel": "The problem",
       "showInNav": true,
       "eyebrow": "The problem",
       "heading": "The password was not the problem. The unexplained interruption was.",
       "left": "On mobile data, Ana Vodafone could identify customers automatically. When the connection changed to Wi-Fi, that context disappeared and the app suddenly asked for credentials without explaining what had changed.",
-      "right": "The broken handoff made a familiar journey feel like an error. It also exposed wider gaps across first-time registration, account recognition, network changes, and returning access—turning one interruption into a broader login redesign."
+      "right": "The broken handoff made a familiar journey feel like an error. It also exposed gaps in first-time registration, account recognition, and returning access. As the sole product designer, I redesigned the whole login journey, not just the moment that broke."
     },
     {
       "type": "rich_text",
       "sectionId": "registration",
-      "navLabel": "Registration",
+      "navLabel": "First-time access",
       "showInNav": true,
       "eyebrow": "First-time access",
-      "heading": "Helping new customers get started without losing momentum.",
-      "body": "The registration journey guided first-time customers from confirming their mobile number through verification, account setup, and profile completion. Each step focused on one clear action, while optional details stayed out of the critical path.",
+      "heading": "Get new customers in, one step at a time.",
+      "body": "I gave each registration step one job: confirm the number, verify it, create a password, complete the profile. Details that aren’t essential, such as email, stay optional.",
       "contentWidth": "wide"
     },
     {
@@ -93,11 +93,11 @@
     {
       "type": "rich_text",
       "sectionId": "network-switch",
-      "navLabel": "The switch",
+      "navLabel": "Two ways in",
       "showInNav": true,
-      "eyebrow": "Why the revamp began",
+      "eyebrow": "Two ways in",
       "heading": "The journey was familiar. The rules changed with the network.",
-      "body": "The redesigned experience separated the journey into two clear paths. On 5G, Ana Vodafone could recognize the customer's mobile number automatically, reduce manual entry, and reassure them that using the app would not consume their data allowance. Wi-Fi required a separate guided path for customers to identify themselves and continue securely.",
+      "body": "I split login into two paths. On 5G, the app recognizes the customer’s number, so there is less to type, and it tells them that using the app won’t use up their data allowance. On Wi-Fi, the app can’t identify them that way, so it guides them through signing in.",
       "contentWidth": "wide"
     },
     {
@@ -127,8 +127,8 @@
       "navLabel": "",
       "showInNav": false,
       "eyebrow": "Path 02 · Wi-Fi",
-      "heading": "Wi-Fi required a clear sign-in path.",
-      "body": "Without network-based identification, customers entered their mobile number and password before continuing into the app.",
+      "heading": "On Wi-Fi, a number and a password.",
+      "body": "Without the mobile network to identify them, customers enter their mobile number, then their password.",
       "contentWidth": "wide"
     },
     {
@@ -155,11 +155,11 @@
     {
       "type": "rich_text",
       "sectionId": "network-transition",
-      "navLabel": "Network change",
+      "navLabel": "Switching to Wi-Fi",
       "showInNav": true,
-      "eyebrow": "Core problem · Mobile data to Wi-Fi",
+      "eyebrow": "The core problem · Switching to Wi-Fi",
       "heading": "Switching networks should not feel like being logged out.",
-      "body": "A customer could begin on mobile data, then move to Wi-Fi while the app was still open. Previously, that change interrupted identification without explaining what happened. We introduced a lightweight overlay that acknowledged the network change, preserved context, and guided the customer into the secure Wi-Fi sign-in path.",
+      "body": "Someone could open the app on mobile data, then move to Wi-Fi while still using it. Before, the app lost track of who they were and didn’t say why. I added a lightweight overlay that says the network has changed, keeps their context, and leads them into Wi-Fi sign-in.",
       "contentWidth": "wide"
     },
     {
@@ -193,9 +193,9 @@
       "sectionId": "faster-return",
       "navLabel": "Biometrics",
       "showInNav": true,
-      "eyebrow": "Biometric access",
+      "eyebrow": "Biometrics",
       "heading": "Enable it once. Return with a touch.",
-      "body": "Biometrics became part of the login moment instead of a separate setup journey. After entering a password, customers could enable biometric access for that account without breaking their flow. On future visits, the app surfaced the saved account and moved directly to biometric confirmation, making the secure path back in feel immediate.",
+      "body": "I moved biometric setup into login instead of leaving it as a separate journey. After entering a password, customers can turn it on for that account. Next time, the app shows the saved account and goes straight to the fingerprint check.",
       "contentWidth": "wide"
     },
     {
@@ -229,16 +229,15 @@
       "sectionId": "outcome",
       "navLabel": "Outcome",
       "showInNav": true,
-      "eyebrow": "Solution summary",
-      "quote": "A clearer login journey.",
-      "attribution": "Ana Vodafone Login",
-      "body": "The solution separated mobile-data and Wi-Fi identification, explained what happened when the network changed, streamlined first-time registration, and embedded biometrics into login for faster returns. Together, these changes turned an unexplained interruption into a clear and secure journey."
+      "eyebrow": "Outcome",
+      "quote": "Changing networks no longer feels like being logged out.",
+      "body": "Mobile data and Wi-Fi now have their own paths. The app explains a network change when it happens, registration asks for one thing at a time, and biometrics are set up as part of login."
     },
     {
       "type": "stats",
       "sectionId": "usage",
       "navLabel": "In use",
-      "showInNav": true,
+      "showInNav": false,
       "eyebrow": "In use",
       "heading": "Switching to Wi-Fi is an everyday moment.",
       "items": [
@@ -257,7 +256,7 @@
     "Mobile",
     "Login"
   ],
-  "deck": "Ana Vodafone could identify customers on mobile data—but switching to Wi-Fi broke that context and made login feel unexplained.",
+  "deck": "When customers moved from mobile data to Wi-Fi, Ana Vodafone asked them to sign in without saying why. I redesigned login to explain the change and keep them moving.",
   "slug": "login-revamp",
   "showInRecommendations": true,
   "thumbnailPixelBase": "#626262",
