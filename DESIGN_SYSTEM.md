@@ -28,7 +28,7 @@ Key concept sizes:
 | Middle statement | Responsive display size defined by `.concept-statement` |
 | Section titles | `18px` Syne 600 via `--concept-section-title` |
 | Card titles | `clamp(17px, 1.35vw, 22px)` |
-| Stat counters | `42px` Syne, one-line odometer slots |
+| Stat numbers | `42px` Syne, one line |
 
 ### Colour tokens
 
@@ -138,7 +138,7 @@ Vertical borders are structural grid lines. The middle card stack uses a two-col
 - Vodafone uses the official red mark asset.
 - Freelance and Various Agencies use centred, bold `F` and `V` tiles.
 - The About heading is omitted; copy follows the timeline after a separator.
-- Metrics use large odometer counters with their labels directly below.
+- Metrics use large static numbers with their labels directly below.
 
 ## Motion
 
@@ -150,19 +150,15 @@ Vertical borders are structural grid lines. The middle card stack uses a two-col
 | Dot glints | Random positions, `3.5–7.5s` independent pulse cycles |
 | Grid rain | Green light pulses travel down the three primary vertical separators every `4.6s` |
 | Mobile line rain | Green pulses travel horizontally across the hero and work-heading dividers every `4.8s` |
-| Odometer counters | Digits roll upward only, from zero to `7+` and `12+`, over `6.5s` |
 | Capability ribbon | Continuous horizontal movement over `28s` |
 | Navigation | Full-width flat header with stable geometry and `12px` backdrop blur |
 | Theme switch | Incoming theme wipes upward from the viewport bottom over `.62s` using the View Transition API |
-
-The counter reels are clipped to one digit height. For multi-digit values, each place rolls the number of turns required to arrive at the final value. The accessible value is supplied through `aria-label` while animated reel glyphs are hidden from assistive technology.
 
 ### Reduced motion
 
 When `prefers-reduced-motion: reduce` is active:
 
 - Grid rain and random glints are removed.
-- Counter reels immediately show their final values.
 - Theme changes apply immediately without the bottom-up wipe.
 - The capability ribbon wraps into a static list with duplicate labels hidden.
 - Touch devices do not render the custom cursor or fluid trail.

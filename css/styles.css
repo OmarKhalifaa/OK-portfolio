@@ -926,48 +926,6 @@ html::-webkit-scrollbar,
   overflow: visible;
 }
 
-.profile-stats .counter-number {
-  display: inline-flex;
-  height: 1em;
-  overflow: hidden;
-  color: inherit;
-  font-size: inherit;
-  line-height: 1;
-}
-
-.profile-stats .counter-slot {
-  display: inline-block;
-  height: 1em;
-  overflow: hidden;
-  color: inherit;
-  font-size: inherit;
-  line-height: 1;
-}
-
-.profile-stats .counter-reel {
-  display: flex;
-  flex-direction: column;
-  color: inherit;
-  font-size: inherit;
-  line-height: 1;
-}
-
-.profile-stats .counter-digit {
-  display: block;
-  flex: 0 0 1em;
-  height: 1em;
-  color: inherit;
-  font-size: inherit;
-  line-height: 1;
-}
-
-.profile-stats .counter-suffix {
-  display: inline-block;
-  color: inherit;
-  font-size: inherit;
-  line-height: 1;
-}
-
 .concept-profile-bottom {
   display: flex;
   align-items: end;

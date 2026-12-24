@@ -96,5 +96,10 @@
   outline-offset: 3px;
 }
 @media (max-width: 520px) {
-  .analytics-notice { right: 12px; bottom: 12px; width: calc(100vw - 24px); padding: 20px; }
+  .analytics-notice { right: 12px; bottom: 12px; width: calc(100vw - 24px); padding: 12px 14px; border-radius: 12px; }
+  .analytics-notice-title { margin-bottom: 2px; font-size: 14px; }
+  .analytics-notice-description { margin-bottom: 2px; font-size: 12px; line-height: 1.5; }
+  .analytics-notice-actions { margin-top: 8px; }
+  .analytics-choice { min-height: 40px; padding: 6px 12px; }
+  .analytics-notice-close { top: 6px; right: 6px; }
 }

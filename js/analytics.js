@@ -138,7 +138,7 @@
   notice.setAttribute('aria-describedby', 'analytics-notice-description');
   const title = element('h2', 'analytics-notice-title', 'Optional analytics');
   title.id = 'analytics-notice-title';
-  const description = element('p', 'analytics-notice-description', 'Analytics cookies help me understand which projects people explore. Google Analytics receives page visits, engagement and contact clicks. You can decline or change your choice any time.');
+  const description = element('p', 'analytics-notice-description', 'Google Analytics cookies show me page visits, engagement and contact clicks. Change your choice any time.');
   description.id = 'analytics-notice-description';
   const privacy = element('a', 'analytics-notice-privacy', 'Google privacy policy');
   privacy.href = 'https://policies.google.com/privacy';

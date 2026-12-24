@@ -2,7 +2,7 @@
 (() => {
   const root = document.documentElement;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const minimumDuration = 1000;
+  const minimumDuration = 300;
   let entered = false;
   let frame;
   let loader;
@@ -25,7 +25,7 @@
   };
 
   // Always release the page if an image, font, or readiness promise stalls.
-  const deadline = setTimeout(() => reveal(reducedMotion.matches), 3000);
+  const deadline = setTimeout(() => reveal(reducedMotion.matches), 1500);
   if (!reducedMotion.matches) root.classList.add('home-enter-pending', 'portfolio-loading');
   reducedMotion.addEventListener('change', event => {
     if (event.matches) reveal(true);
@@ -63,7 +63,7 @@
       const timeProgress = Math.min(1, elapsed / minimumDuration);
       const displayProgress = Math.min(target, 100 * (1 - (1 - timeProgress) ** 2));
       counter.textContent = `${Math.floor(displayProgress)}%`;
-      if (target === 100 && elapsed >= minimumDuration + 120) {
+      if (target === 100 && elapsed >= minimumDuration) {
         reveal();
         return;
       }

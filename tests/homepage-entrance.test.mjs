@@ -49,9 +49,9 @@ test('loader finishes once, restores prior inert states, and removes itself afte
   page.boot();
   assert.ok(page.content.every(element => element.inert));
   await settle();
-  page.frame(500);
+  page.frame(150);
   assert.equal(page.counter.textContent, '75%');
-  page.frame(1120);
+  page.frame(300);
   assert.equal(page.counter.textContent, '100%');
   assert.equal(page.loader.leaving, true);
   assert.deepEqual(page.content.map(element => element.inert), [false, true]);
@@ -65,9 +65,9 @@ test('stalled assets cannot leave the homepage blocked', async () => {
   const page = fixture({ stalled: true });
   page.boot();
   await settle();
-  page.frame(2000);
+  page.frame(1000);
   assert.equal(page.ready(), 0);
-  page.timer(3000);
+  page.timer(1500);
   assert.equal(page.ready(), 1);
   assert.equal(page.content[0].inert, false);
   assert.equal(page.classes.size, 0);
