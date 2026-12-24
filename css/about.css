@@ -448,7 +448,8 @@
     position: relative;
     height: auto;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: clamp(220px, 28vw, 320px) minmax(0, 1fr);
+    align-items: start;
     gap: 24px 32px;
     padding: 64px 28px;
     border-top: 1px solid var(--border);
@@ -489,7 +490,7 @@
   .connect-marquee,
   .connect-track { min-height: 160px; }
   .about-profile { display: flex; flex-direction: column; padding: 56px 20px 30px; }
-  .about-portrait { width: 100%; margin-bottom: 8px; }
+  .about-portrait { width: 100%; max-width: 360px; margin-bottom: 8px; }
   .about-portrait img { max-height: none; }
   .about-profile-block { width: 100%; padding-bottom: 20px; }
 }

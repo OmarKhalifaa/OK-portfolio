@@ -187,7 +187,7 @@ export async function build() {
       const relative = localPath($(element).attr('src'));
       if (relative && imageMap.has(`/${relative}`)) $(element).attr(imageMap.get(`/${relative}`));
       if ($(element).hasClass('next-card-image')) $(element).attr('sizes', '(max-width: 720px) calc(100vw - 22px), (max-width: 960px) calc(33.333vw - 85px), (max-width: 1180px) calc(33.333vw - 171px), calc(16vw - 22px)');
-      if ($(element).closest('.about-portrait').length) $(element).attr('sizes', '(max-width: 820px) calc(100vw - 28px), 340px');
+      if ($(element).closest('.about-portrait').length) $(element).attr('sizes', '360px');
       if ($(element).closest('.projects-card').length) $(element).attr('sizes', '(max-width: 820px) calc(100vw - 28px), (max-width: 1180px) calc(31vw - 28px), calc(24vw - 28px)');
       $(element).attr('decoding', 'async');
     });
