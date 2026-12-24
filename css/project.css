@@ -2123,6 +2123,10 @@ body[data-project="digital-store"] .cms-prototype-block figcaption {
 .results-grid div:last-child { border-right: 0; }
 .results-grid strong { color: var(--accent); font: 600 clamp(42px, 4vw, 66px)/1 "Syne", sans-serif; letter-spacing: -.05em; }
 .results-grid span { max-width: 160px; color: var(--text-2); font-size: 13px; line-height: 1.5; }
+@media (min-width: 721px) {
+  .results-grid:has(> div:nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); }
+  .results-grid:has(> div:nth-child(2):last-child) span { max-width: 240px; }
+}
 
 .cms-process { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--border); }
 .cms-process article { min-height: 230px; padding: 26px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }

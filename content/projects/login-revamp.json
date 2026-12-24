@@ -233,6 +233,24 @@
       "quote": "A clearer login journey.",
       "attribution": "Ana Vodafone Login",
       "body": "The solution separated mobile-data and Wi-Fi identification, explained what happened when the network changed, streamlined first-time registration, and embedded biometrics into login for faster returns. Together, these changes turned an unexplained interruption into a clear and secure journey."
+    },
+    {
+      "type": "stats",
+      "sectionId": "usage",
+      "navLabel": "In use",
+      "showInNav": true,
+      "eyebrow": "In use",
+      "heading": "Switching to Wi-Fi is an everyday moment.",
+      "items": [
+        {
+          "value": "1.6M+",
+          "label": "Wi-Fi number entries recorded"
+        },
+        {
+          "value": "73K",
+          "label": "Entries a day, on average"
+        }
+      ]
     }
   ],
   "homepageTags": [
